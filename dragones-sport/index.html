@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Dragones Sport Backoffice</title>
+<meta name="description" content="Demo de backoffice para centro deportivo: alumnos, instructores, pagos, nóminas, calendario y salas por especialidad.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:ital,wght@0,600;0,700;0,800;1,700;1,800&family=Inter:wght@400;500;600;700&display=swap">
+<link rel="stylesheet" href="css/styles.css">
+<script>try{document.documentElement.dataset.theme=localStorage.getItem("ds-theme")||"light"}catch(e){document.documentElement.dataset.theme="light"}</script>
+</head>
+<body>
+<div class="app">
+  <aside class="side" id="side">
+    <div class="brand">
+      <svg viewBox="0 0 48 48" aria-hidden="true"><defs><linearGradient id="lg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ff9d2e"/><stop offset="1" stop-color="#ff4a2b"/></linearGradient></defs><path d="M24 2l18 8v14c0 11-8 18-18 22C14 42 6 35 6 24V10z" fill="url(#lg)"/><path d="M17 15h8c7 0 11 4 11 9s-4 9-11 9h-8zm6 5v8h2c3 0 5-1.600 5-4s-2-4-5-4z" fill="#12060a"/><path d="M33 8l5-5 1 7z" fill="#ffd27a"/></svg>
+      <div><b>Dragones Sport</b><small>Backoffice</small></div>
+    </div>
+    <nav class="nav" aria-label="Principal">
+      <div class="navgroup">Panel</div>
+      <a href="#dashboard" data-r="dashboard"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"><path d="M3 13h8V3H3zm10 8h8V11h-8zM3 21h8v-6H3zm10-18v6h8V3z"/></svg>Dashboard</a>
+      <div class="navgroup">Gestión</div>
+      <a href="#alumnos" data-r="alumnos"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="9" cy="8" r="4"/><path d="M2 21a7 7 0 0 1 14 0M17 4a4 4 0 0 1 0 8m5 9a6 6 0 0 0-4-5.600"/></svg>Alumnos</a>
+      <a href="#instructores" data-r="instructores"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="14" r="6"/><path d="M13 9l8-4v6l-4 1M9 11v3"/></svg>Instructores</a>
+      <div class="navgroup">Finanzas</div>
+      <a href="#pagos" data-r="pagos"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><rect x="2" y="5" width="20" height="14" rx="2"/><path d="M2 10h20M6 15h4"/></svg>Pagos</a>
+      <a href="#nominas" data-r="nominas"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16v16l-3-2-2 2-3-2-3 2-2-2-3 2zM8 9h8M8 13h5"/></svg>Nóminas</a>
+      <div class="navgroup">Planificación</div>
+      <a href="#calendario" data-r="calendario"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><rect x="3" y="4" width="18" height="17" rx="2"/><path d="M3 9h18M8 2v4m8-4v4"/></svg>Calendario y huecos</a>
+      <a href="#profesor" data-r="profesor"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="3" width="14" height="18" rx="2"/><path d="M9 3v3h6V3M9 12l2 2 4-4"/></svg>Vista profesor</a>
+      <div class="navgroup">Especialidades</div>
+      <a href="#natacion" data-r="natacion"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M2 15c2 0 2-2 4-2s2 2 4 2 2-2 4-2 2 2 4 2 2-2 4-2M2 20c2 0 2-2 4-2s2 2 4 2 2-2 4-2 2 2 4 2 2-2 4-2"/><circle cx="16" cy="6" r="2"/></svg>Natación<i class="dot" style="background:var(--natacion)"></i></a>
+      <a href="#spinning" data-r="spinning"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="6" cy="16" r="4"/><circle cx="18" cy="16" r="4"/><path d="M6 16l4-8h5l3 8M10 8L9 5H7m8 3l1-2h2"/></svg>Spinning<i class="dot" style="background:var(--spinning)"></i></a>
+      <a href="#zumba" data-r="zumba"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="5" r="2.500"/><path d="M12 8v6m0 0l-3 7m3-7l3 7M5 6l4 4m10-4l-4 4"/></svg>Zumba<i class="dot" style="background:var(--zumba)"></i></a>
+      <a href="#yoga" data-r="yoga"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="5" r="2.500"/><path d="M12 8v5M5 20c0-3 3-5 7-5s7 2 7 5M4 11l8 2 8-2"/></svg>Yoga<i class="dot" style="background:var(--yoga)"></i></a>
+    </nav>
+    <div class="foot"><b>Demo de propuesta</b><br>Todos los datos son ficticios. Los cambios (altas, pagos, inscripciones) se guardan solo mientras la página está abierta.</div>
+  </aside>
+  <main class="main"><div class="wrap">
+    <div class="top"><button class="burger" id="burger" aria-label="Abrir menú"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button><span class="crumb" id="crumb">Panel</span><span class="sp"></span><button class="themebtn" id="theme" aria-label="Cambiar entre modo claro y oscuro"><svg class="moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 13A9 9 0 1 1 11 3a7 7 0 0 0 10 10z"/></svg><svg class="sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M4.900 4.900l1.400 1.400m11.400 11.400l1.400 1.400M2 12h2m16 0h2M4.900 19.100l1.400-1.400m11.400-11.400l1.400-1.400"/></svg><span id="themelbl">Modo oscuro</span></button><span class="pill-demo"><i></i>Demo · datos ficticios</span></div>
+    <div id="view"></div>
+  </div></main>
+</div>
+<div class="toasts" id="toasts" aria-live="polite"></div>
+<script src="js/data.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>
