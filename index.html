@@ -5,18 +5,57 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="robots" content="noindex">
   <title>Demos · Centro de Enseñanza y Capacitación</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Montserrat:wght@700;800&display=swap">
   <link rel="stylesheet" href="assets/styles.css">
 </head>
 <body>
-  <header>
-    <h1>Centro de Enseñanza y Capacitación</h1>
-    <p>Muestras de productos</p>
+  <header class="topbar">
+    <div class="wrap">
+      <img src="assets/logo.png" alt="Centro de Enseñanza y Capacitación">
+      <span class="pill">Demos</span>
+    </div>
   </header>
-  <main>
-    <a class="card" href="dragones-sport/">
-      <h2>Dragones Sport</h2>
-      <p>Backoffice del área deportiva</p>
+
+  <section class="hero">
+    <div class="wrap">
+      <p class="eyebrow">Muestras interactivas</p>
+      <h1>Conoce nuestros productos <em>antes de implementarlos</em></h1>
+      <p class="lead">Explora cada demo desde el navegador, sin instalar nada y con datos ficticios.</p>
+    </div>
+  </section>
+
+  <main class="wrap">
+    <a class="product" href="dragones-sport/">
+      <div class="preview" aria-hidden="true">
+        <div class="window">
+          <div class="dots"><i></i><i></i><i></i></div>
+          <div class="screen">
+            <div class="side"><b></b><b></b><b></b><b></b><b></b></div>
+            <div class="panel">
+              <div class="stats"><span></span><span></span><span></span></div>
+              <div class="chart"><s></s><s></s><s></s><s></s><s></s><s></s></div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="info">
+        <p class="tag">Gestión deportiva</p>
+        <h2>Dragones Sport</h2>
+        <p class="summary">Backoffice para administrar el área deportiva desde un solo panel.</p>
+        <ul>
+          <li>Alumnos</li>
+          <li>Instructores</li>
+          <li>Pagos</li>
+          <li>Nóminas</li>
+          <li>Calendario</li>
+        </ul>
+        <span class="cta">Abrir demo <span aria-hidden="true">&rarr;</span></span>
+      </div>
     </a>
   </main>
+
+  <footer>Centro de Enseñanza y Capacitación · Información de demostración</footer>
 </body>
 </html>
